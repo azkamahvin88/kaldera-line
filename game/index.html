@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KALDERA LINE — Ashfall over the Terraced Isles</title>
+<style>
+  html,body{margin:0;padding:0;background:#0b2a33;overflow:hidden;height:100%}
+  #wrap{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:radial-gradient(120% 120% at 50% 30%,#16424f,#07181e)}
+  canvas{display:block;box-shadow:0 18px 70px rgba(0,0,0,.55);background:#79c7d8}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="720"></canvas></div>
+<script>window.KL = window.KL || {};</script>
+<script src="src/flight-model.js"></script>
+<script src="src/aircraft-builder.js"></script>
+<script src="src/camera-rig.js"></script>
+<script src="src/terraced-isles-world.js"></script>
+<script src="src/ashfront-weather.js"></script>
+<script src="src/cockpit-gauges.js"></script>
+<script src="src/hud-checklist.js"></script>
+<script src="src/sorties-campaign.js"></script>
+<script src="src/decision-cards.js"></script>
+<script src="src/damage-systems.js"></script>
+<script src="src/refits-and-feats.js"></script>
+<script src="src/input-controls.js"></script>
+<script src="src/radio-tower.js"></script>
+<script src="src/audio-engine.js"></script>
+<script src="src/shots-staging.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
